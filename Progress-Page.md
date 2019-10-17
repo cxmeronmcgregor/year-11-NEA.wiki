@@ -4,7 +4,7 @@ Current progress:
 **File:** save2.py
 
 **Code:**
-`import sys
+``import sys
 import time
 
 dicewinner = "Player 2"
@@ -14,4 +14,4 @@ f = open ("winner.txt", "a")
 f.write(dicewinner)
 
 f.close()
-`
+``
