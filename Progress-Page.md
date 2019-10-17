@@ -5,13 +5,13 @@ Current progress:
 
 **Code:**
 
-`import sys
-import time
+> import sys
+> import time
 
-dicewinner = "Player 2"
+> dicewinner = "Player 2"
 
-f = open ("winner.txt", "w")
-f = open ("winner.txt", "a")
-f.write(dicewinner)
+> f = open ("winner.txt", "w")
+> f = open ("winner.txt", "a")
+> f.write(dicewinner)
 
-f.close()`
+> f.close()
